@@ -8,7 +8,7 @@ Warmer temperatures over time are changing weather patterns and disrupting the u
 Our tool aims to visualize the impacts that climate change will have on people in different regions. It has two parts the first part overlays population data with drought data and the second part overlays population data with rising sea level data. In both parts, you are able to select a region and see how many people will be affected by climate change in that region. By visualizing this data we hope to make it more apparent just how drastically climate change affects us.
 
 Data
-* The sea level data is a Bathtub Model based on the uncertainty of projections of the sea-level rise impact module of TerrSet-Geospatial Monitoring and Modeling System software (Clark Labs, 2020)
+* The sea level data is a Bathtub Model based on the uncertainty of projections (year 2081-2100) of the sea-level rise impact module of TerrSet-Geospatial Monitoring and Modeling System software (Clark Labs, 2020)
 * The population data is from NASA SEDAC at the Center for International Earth Science Information Network
 * The Drought data was provided by UC Merced Climatology Lab.
 
