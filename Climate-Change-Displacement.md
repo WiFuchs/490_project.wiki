@@ -12,17 +12,23 @@ Data
 * The population data is from NASA SEDAC at the Center for International Earth Science Information Network
 * The Drought data was provided by UC Merced Climatology Lab.
 
-[Google Earth Engine Project](https://code.earthengine.google.com/?accept_repo=users/wifuchs/climate_displacement)
-
 ### Results
-Our results visually demonstrate the negative consequences of climate change in both coastal regions and more inland regions. 
+Our results visually demonstrate the negative consequences of climate change in both coastal regions and more inland regions. We have made all of our source code public and created two apps that allow non-technical people to explore the data.
+* [Source Code](https://code.earthengine.google.com/?accept_repo=users/wifuchs/climate_displacement)
+* [Drought Impact Explorer](https://wifuchs.users.earthengine.app/view/drought-impact-explorer)
+* [Sea Level Rise Impact Explorer](https://wifuchs.users.earthengine.app/view/sea-level-rise-impact-explorer)
 
 #### Technical Challenges
 Sarah: One of the biggest technical challenges I had was getting the population data to properly sum based on the geographic region. Originally we were going to use a data set that represented population as the estimated number of people residing in each grid cell but when we went to calculate the sum the counts were way lower than they should be. We switched the dataset to a dataset that represented population as the estimated number of persons per square kilometer (population_density). From there we just had to change the scale to 1000m and the population count was correct after that.  
 
+Will: I struggled with timeouts and compute limits. Google EE times out after around 5 minutes of computation, and only allows you to process 1e7 pixels at a time under normal circumstances. This meant that we couldn't sum up the number of people impacted by drought / sea level rise worldwide, so we decided to create an interactive tool that people could use to explore the data themselves. When we started this project, I wanted to create something that drives home the impact of climate change on people worldwide. I think that an interactive tool accomplishes this better than an estimation of the number of people impacted worldwide, because it is much more engaging to explore data than to read statistics. So, I think that this technical limitation actually drove us to create a better final product.
+
 #### Most interesting learning outcomes
 Sarah: Visualizing the data definitely helps drive home just how impactful climate change is and will continue to be. I was surprised by just how devastatingly high sea levels are projected to get. Especially when you consider just how densely populated some of these coastal cities are (>30% of the world lives in coastal cities). For example, the tip of Vietnam is projected to have a sharp increase in sea level which is going to negatively impact the roughly 24 million people who live there.
 
+Will: I was surprised how much of the world is currently experiencing drought. Our model only calculates the number of people living in areas directly affected by drought, but this is only a subset of the people affected by that drought. If water or food are exported from a drought stricken area, many more people who are not captured in our model will be impacted. Even though our model is a lower bound, some areas still show millions of people experiencing severe drought.
+
 ### Contributions
-Sarah: Wrote the Sea Level Displacement app
-Will: Wrote the Drought Displacement app
+Sarah: Wrote the Sea Level Impact Explorer app.
+
+Will: Wrote the Drought Impact Explorer app.
