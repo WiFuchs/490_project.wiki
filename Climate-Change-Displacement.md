@@ -8,9 +8,9 @@ Warmer temperatures over time are changing weather patterns and disrupting the u
 Our tool aims to visualize the impacts that climate change will have on people in different regions. It has two parts the first part overlays population data with drought data and the second part overlays population data with rising sea level data. In both parts, you are able to select a region and see how many people will be affected by climate change in that region. By visualizing this data we hope to make it more apparent just how drastically climate change affects us.
 
 Data
-* The sea level data is a Bathtub Model based on the uncertainty of projections (year 2081-2100) of the sea-level rise impact module of TerrSet-Geospatial Monitoring and Modeling System software (Clark Labs, 2020)
-* The population data is from NASA SEDAC at the Center for International Earth Science Information Network
-* The Drought data was provided by UC Merced Climatology Lab.
+* Terres de Lima L, Fernández-Fernández S, Gonçalves JF, Magalhães Filho L, Bernardes C. Development of Tools for Coastal Management in Google Earth Engine: Uncertainty Bathtub Model and Bruun Rule. Remote Sensing. 2021; 13(8):1424. https://doi.org/10.3390/rs13081424
+* Center for International Earth Science Information Network - CIESIN - Columbia University. 2018. Gridded Population of the World, Version 4 (GPWv4): Population Density, Revision 11. Palisades, NY: NASA Socioeconomic Data and Applications Center (SEDAC). https://doi.org/10.7927/H49C6VHW. Accessed DAY MONTH YEAR.
+* Abatzoglou, J.T., S.Z. Dobrowski, S.A. Parks, K.C. Hegewisch, 2018, Terraclimate, a high-resolution global dataset of monthly climate and climatic water balance from 1958-2015, Scientific Data 5:170191, doi:10.1038/sdata.2017.191
 
 ### Results
 Our results visually demonstrate the negative consequences of climate change in both coastal regions and more inland regions. We have made all of our source code public and created two apps that allow non-technical people to explore the data.
